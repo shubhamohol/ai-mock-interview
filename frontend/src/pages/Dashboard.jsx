@@ -55,7 +55,7 @@ function Dashboard() {
                 }
 
                 const response = await axios.get(
-                    "http://localhost:5000/api/interviews/dashboard",
+                    "http://https://ai-mock-interview-backend-b7eb.onrender.com/api/interviews/dashboard",
                     {
                         headers: {
                             Authorization: `Bearer ${token}`

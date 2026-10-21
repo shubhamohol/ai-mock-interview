@@ -70,7 +70,7 @@ function Register() {
             setLoading(true);
 
             const response = await axios.post(
-                "http://localhost:5000/api/auth/register",
+                "http://https://ai-mock-interview-backend-b7eb.onrender.com/api/auth/register",
                 {
                     name: name.trim(),
                     email: email.trim(),

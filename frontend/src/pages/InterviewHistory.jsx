@@ -22,7 +22,7 @@ function InterviewHistory() {
                 }
 
                 const response = await axios.get(
-                    "http://localhost:5000/api/interviews/history",
+                    "http://https://ai-mock-interview-backend-b7eb.onrender.com/api/interviews/history",
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -67,7 +67,7 @@ function InterviewHistory() {
 
         try {
             await axios.delete(
-                `http://localhost:5000/api/interviews/${interview.id}`,
+                `http://https://ai-mock-interview-backend-b7eb.onrender.com/api/interviews/${interview.id}`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`

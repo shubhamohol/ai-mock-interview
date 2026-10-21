@@ -96,7 +96,7 @@ const handleNext = async () => {
 
         // Send all questions and answers to the backend
         const response = await axios.post(
-            "http://localhost:5000/api/ai/evaluate",
+            "http://https://ai-mock-interview-backend-b7eb.onrender.com/api/ai/evaluate",
             {
                 role,
                 interviewType,

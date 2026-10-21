@@ -82,7 +82,7 @@ function Result() {
             try {
                 // Fetch the saved interview belonging to the logged-in user
                 const response = await axios.get(
-                    `http://localhost:5000/api/interviews/${id}`,
+                    `http://https://ai-mock-interview-backend-b7eb.onrender.com/api/interviews/${id}`,
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
