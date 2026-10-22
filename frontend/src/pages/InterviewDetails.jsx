@@ -22,7 +22,7 @@ function InterviewDetails() {
                 }
 
                 const response = await axios.get(
-                    `http://https://ai-mock-interview-backend-b7eb.onrender.com/api/interviews/${id}`,
+                    `https://ai-mock-interview-backend-b7eb.onrender.com/api/interviews/${id}`,
                     {
                         headers: {
                             Authorization: `Bearer ${token}`

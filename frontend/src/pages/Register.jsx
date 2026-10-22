@@ -70,7 +70,7 @@ function Register() {
             setLoading(true);
 
             const response = await axios.post(
-                "http://https://ai-mock-interview-backend-b7eb.onrender.com/api/auth/register",
+                "https://ai-mock-interview-backend-b7eb.onrender.com/api/auth/register",
                 {
                     name: name.trim(),
                     email: email.trim(),
@@ -87,15 +87,25 @@ function Register() {
             setEmail("");
             setPassword("");
             setShowPassword(false);
-        } catch (error) {
-            setMessage(
-                error.response?.data?.message ||
-                "Registration failed. Please try again."
-            );
-            setMessageType("error");
-        } finally {
-            setLoading(false);
-        }
+       
+} catch (error) {
+    console.error("Registration error:", error);
+
+    if (error.response) {
+        setMessage(
+            `Server error (${error.response.status}): ${
+                error.response.data?.message || "Request failed"
+            }`
+        );
+    } else {
+        setMessage(`Connection error: ${error.message}`);
+    }
+
+    setMessageType("error");
+} finally {
+    setLoading(false);
+}
+
     };
 
     const inputClass =

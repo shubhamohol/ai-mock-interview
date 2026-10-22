@@ -46,7 +46,7 @@ function InterviewSetup() {
 
         // Request AI-generated questions
         const response = await axios.post(
-            "http://https://ai-mock-interview-backend-b7eb.onrender.com/api/ai/generate-question",
+            "https://ai-mock-interview-backend-b7eb.onrender.com/api/ai/generate-question",
             {
                 role,
                 interviewType,

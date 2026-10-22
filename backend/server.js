@@ -14,12 +14,16 @@ const app = express();
 
 // Use the frontend origins configured in .env.
 // During local development, allow the Vite frontend by default.
+
 const allowedOrigins = (
-    process.env.FRONTEND_URL || "http://localhost:5173"
+    process.env.FRONTEND_URL
+        ? `${process.env.FRONTEND_URL},http://localhost:5173`
+        : "http://localhost:5173"
 )
     .split(",")
-    .map((origin) => origin.trim())
+    .map((origin) => origin.trim().replace(/\/$/, ""))
     .filter(Boolean);
+
 
 // Allow requests only from configured frontend origins.
 // Requests without an Origin header, such as Thunder Client,
