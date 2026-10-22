@@ -1,5 +1,6 @@
 
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import axios from "axios";
 
 function Register() {
@@ -288,12 +289,12 @@ function Register() {
                                 <p>{message}</p>
 
                                 {messageType === "success" && (
-                                    <a
-                                        href="/login"
-                                        className="inline-block mt-2 font-semibold underline underline-offset-4 hover:text-white"
-                                    >
-                                        Continue to Login →
-                                    </a>
+                                    <Link
+    to="/login"
+    className="inline-block mt-2 font-semibold underline underline-offset-4 hover:text-white"
+>
+    Continue to Login →
+</Link>
                                 )}
                             </div>
                         )}
@@ -324,12 +325,12 @@ function Register() {
                     <div className="text-center mt-7">
                         <p className="text-slate-400 text-sm sm:text-base">
                             Already have an account?{" "}
-                            <a
-                                href="/login"
-                                className="text-blue-400 hover:text-blue-300 font-semibold transition"
-                            >
-                                Login
-                            </a>
+                           <Link
+    to="/login"
+    className="text-blue-400 hover:text-blue-300 font-semibold transition"
+>
+    Login
+</Link>
                         </p>
                     </div>
                 </div>
