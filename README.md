@@ -31,6 +31,52 @@ An AI-powered mock interview platform designed to help students and job seekers 
 - Groq API
 - LLM-based question generation and answer evaluation
 
+ Architecture Overview
+
+                    ┌──────────────────────────┐
+                    │          USER            │
+                    │    (Web Browser)         │
+                    └────────────┬─────────────┘
+                                 │
+                                 ▼
+                    ┌──────────────────────────┐
+                    │       FRONTEND            │
+                    │       React.js            │
+                    │                          │
+                    │  • Login / Registration  │
+                    │  • User Dashboard        │
+                    │  • Mock Interview        │
+                    │  • AI Feedback           │
+                    │  • Interview History     │
+                    └────────────┬─────────────┘
+                                 │
+                                 │ HTTP Requests / JSON
+                                 │ REST API
+                                 ▼
+                    ┌──────────────────────────┐
+                    │        BACKEND           │
+                    │    Node.js + Express.js  │
+                    │                          │
+                    │  • API Routes            │
+                    │  • Controllers           │
+                    │  • JWT Authentication    │
+                    │  • Business Logic        │
+                    │  • AI Integration        │
+                    └──────────┬───────────────┘
+                               │
+                  ┌────────────┴────────────┐
+                  │                         │
+                  ▼                         ▼
+       ┌─────────────────────┐   ┌─────────────────────┐
+       │     GROQ API        │   │      MySQL          │
+       │                     │   │                     │
+       │  • Question         │   │  • User Data        │
+       │    Generation       │   │  • Interview Data   │
+       │  • Answer           │   │  • Interview        │
+       │    Evaluation       │   │    Results          │
+       │  • AI Feedback      │   │  • User History     │
+       └─────────────────────┘   └─────────────────────┘
+
 ## 🏗️ Project Structure
 
 ```text
